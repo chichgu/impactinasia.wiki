@@ -1,4 +1,4 @@
-Welcome to the impactinasia wiki!
+Welcome to the Impact in Asia wiki!
 
 Impact in Asia connects those who want to make a difference in Asia. We turn those connections into actions, from being the change we want to see to choosing to work with organizations or initiatives that seek to make a positive impact.
 
